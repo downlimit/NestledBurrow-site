@@ -1,0 +1,1 @@
+import{nr as e,tr as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as extractHighlightsPixelShaderWGSL};

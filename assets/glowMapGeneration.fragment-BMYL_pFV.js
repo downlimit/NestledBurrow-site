@@ -1,0 +1,1 @@
+import{Sn as e,xn as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as glowMapGenerationPixelShaderWGSL};

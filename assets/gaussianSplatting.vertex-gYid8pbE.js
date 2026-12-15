@@ -1,0 +1,1 @@
+import{lo as e,uo as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as gaussianSplattingVertexShader};

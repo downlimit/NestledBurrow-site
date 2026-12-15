@@ -1,0 +1,1 @@
+import{Ai as e,ki as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as meshUVSpaceRendererFinaliserVertexShader};

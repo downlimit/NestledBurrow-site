@@ -1,0 +1,1 @@
+import{gi as e,hi as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as particlesVertexShader};

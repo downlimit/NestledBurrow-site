@@ -1,0 +1,1 @@
+import{mo as e,po as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as fxaaVertexShader};

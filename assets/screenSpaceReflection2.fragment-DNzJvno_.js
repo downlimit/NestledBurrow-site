@@ -1,0 +1,1 @@
+import{C as e,w as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as screenSpaceReflection2PixelShaderWGSL};

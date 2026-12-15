@@ -1,0 +1,1 @@
+import{_a as e,va as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as iblShadowAccumulationPixelShader};

@@ -1,0 +1,1 @@
+import{Uo as e,Wo as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as copyTexture3DLayerToTexturePixelShader};

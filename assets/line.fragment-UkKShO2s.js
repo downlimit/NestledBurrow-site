@@ -1,0 +1,1 @@
+import{Bi as e,zi as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as linePixelShader};

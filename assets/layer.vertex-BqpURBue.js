@@ -1,0 +1,1 @@
+import{Gi as e,Ki as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as layerVertexShader};

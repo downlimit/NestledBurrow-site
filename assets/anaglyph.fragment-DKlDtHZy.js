@@ -1,0 +1,1 @@
+import{gs as e,hs as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as anaglyphPixelShader};

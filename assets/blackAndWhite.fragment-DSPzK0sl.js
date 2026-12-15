@@ -1,0 +1,1 @@
+import{as as e,os as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as blackAndWhitePixelShader};

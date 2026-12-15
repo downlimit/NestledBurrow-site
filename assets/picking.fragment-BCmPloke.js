@@ -1,0 +1,1 @@
+import{mi as e,pi as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as pickingPixelShader};

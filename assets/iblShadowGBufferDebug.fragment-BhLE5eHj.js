@@ -1,0 +1,1 @@
+import{Nt as e,Pt as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as iblShadowGBufferDebugPixelShaderWGSL};

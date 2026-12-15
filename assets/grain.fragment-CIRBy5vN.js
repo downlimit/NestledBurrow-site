@@ -1,0 +1,1 @@
+import{mn as e,pn as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as grainPixelShaderWGSL};

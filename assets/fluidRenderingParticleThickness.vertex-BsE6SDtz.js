@@ -1,0 +1,1 @@
+import{So as e,xo as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as fluidRenderingParticleThicknessVertexShader};

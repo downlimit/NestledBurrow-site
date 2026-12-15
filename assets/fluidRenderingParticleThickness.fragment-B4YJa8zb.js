@@ -1,0 +1,1 @@
+import{Un as e,Wn as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as fluidRenderingParticleThicknessPixelShaderWGSL};

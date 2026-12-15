@@ -1,0 +1,1 @@
+import{Ut as e,Wt as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as iblGenerateVoxelMipPixelShaderWGSL};

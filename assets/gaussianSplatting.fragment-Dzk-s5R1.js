@@ -1,0 +1,1 @@
+import{do as e,fo as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as gaussianSplattingPixelShader};
