@@ -1,0 +1,1 @@
+import{Bi as e,zi as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as linePixelShader};

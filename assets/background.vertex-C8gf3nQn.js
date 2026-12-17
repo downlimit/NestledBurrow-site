@@ -1,0 +1,1 @@
+import{Mr as e,jr as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as backgroundVertexShaderWGSL};

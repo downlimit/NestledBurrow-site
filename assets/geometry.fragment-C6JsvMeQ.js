@@ -1,0 +1,1 @@
+import{co as e,so as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as geometryPixelShader};

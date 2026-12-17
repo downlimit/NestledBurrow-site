@@ -1,0 +1,1 @@
+import{A as e,k as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as proceduralVertexShaderWGSL};

@@ -1,0 +1,1 @@
+import{Ai as e,ki as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as meshUVSpaceRendererFinaliserVertexShader};

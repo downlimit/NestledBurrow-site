@@ -1,0 +1,1 @@
+import{$n as e,er as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as filterPixelShaderWGSL};

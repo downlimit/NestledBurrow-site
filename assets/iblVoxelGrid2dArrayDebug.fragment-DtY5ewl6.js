@@ -1,1 +1,0 @@
-import{ia as e,ra as t}from"./babylon.inspector.bundle-BDe-0y8z.js";e();export{t as iblVoxelGrid2dArrayDebugPixelShader};

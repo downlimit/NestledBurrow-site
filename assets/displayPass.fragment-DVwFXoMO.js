@@ -1,0 +1,1 @@
+import{ir as e,rr as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as displayPassPixelShaderWGSL};

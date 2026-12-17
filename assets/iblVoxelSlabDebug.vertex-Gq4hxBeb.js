@@ -1,0 +1,1 @@
+import{_t as e,vt as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as iblVoxelSlabDebugVertexShaderWGSL};

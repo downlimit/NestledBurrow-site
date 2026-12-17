@@ -1,0 +1,1 @@
+import{di as e,fi as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as pickingVertexShader};

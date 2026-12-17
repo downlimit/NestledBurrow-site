@@ -1,0 +1,1 @@
+import{Br as e,zr as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as tonemapPixelShader};

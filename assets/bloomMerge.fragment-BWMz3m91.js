@@ -1,0 +1,1 @@
+import{Cr as e,wr as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as bloomMergePixelShaderWGSL};

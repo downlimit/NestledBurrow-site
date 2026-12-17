@@ -1,0 +1,1 @@
+import{Na as e,Pa as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as highlightsPixelShader};

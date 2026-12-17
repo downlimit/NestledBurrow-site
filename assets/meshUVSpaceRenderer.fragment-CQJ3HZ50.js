@@ -1,0 +1,1 @@
+import{Fi as e,Ii as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as meshUVSpaceRendererPixelShader};

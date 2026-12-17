@@ -1,0 +1,1 @@
+import{Hu as e,Uu as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as ComputeShaderBoundingHelper};

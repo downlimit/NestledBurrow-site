@@ -1,1 +1,0 @@
-import{Gn as e,Kn as t}from"./babylon.inspector.bundle-BDe-0y8z.js";t();export{e as fluidRenderingParticleDiffusePixelShaderWGSL};

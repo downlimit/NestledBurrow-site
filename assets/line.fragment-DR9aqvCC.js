@@ -1,0 +1,1 @@
+import{at as e,ot as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as linePixelShaderWGSL};

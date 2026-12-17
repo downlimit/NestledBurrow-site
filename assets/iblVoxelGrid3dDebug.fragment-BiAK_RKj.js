@@ -1,0 +1,1 @@
+import{na as e,ta as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as iblVoxelGrid3dDebugPixelShader};

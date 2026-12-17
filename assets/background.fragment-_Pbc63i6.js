@@ -1,0 +1,1 @@
+import{ms as e,ps as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as backgroundPixelShader};

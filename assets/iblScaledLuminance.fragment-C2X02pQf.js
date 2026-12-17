@@ -1,0 +1,1 @@
+import{Bt as e,zt as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as iblScaledLuminancePixelShaderWGSL};

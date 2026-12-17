@@ -1,1 +1,0 @@
-import{bt as e,yt as t}from"./babylon.inspector.bundle-BDe-0y8z.js";e();export{t as iblVoxelSlabDebugPixelShaderWGSL};

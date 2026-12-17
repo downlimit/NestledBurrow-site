@@ -1,0 +1,1 @@
+import{Sr as e,xr as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as boundingBoxRendererPixelShaderWGSL};

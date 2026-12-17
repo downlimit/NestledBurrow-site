@@ -1,0 +1,1 @@
+import{Jo as e,qo as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as colorCorrectionPixelShader};

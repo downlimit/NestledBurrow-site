@@ -1,0 +1,1 @@
+import{Ct as e,wt as t}from"./babylon.inspector.bundle-SnLUAS3j.js";t();export{e as iblVoxelGrid2dArrayDebugPixelShaderWGSL};

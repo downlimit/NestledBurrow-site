@@ -1,0 +1,1 @@
+import{Jn as e,qn as t}from"./babylon.inspector.bundle-SnLUAS3j.js";e();export{t as fluidRenderingParticleDepthVertexShaderWGSL};
