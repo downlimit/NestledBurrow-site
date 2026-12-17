@@ -1,1 +1,0 @@
-import{go as e,ho as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as fxaaPixelShader};

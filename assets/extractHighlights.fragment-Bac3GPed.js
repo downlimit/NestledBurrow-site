@@ -1,1 +1,0 @@
-import{Fo as e,Io as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as extractHighlightsPixelShader};

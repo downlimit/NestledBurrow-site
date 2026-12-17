@@ -1,1 +1,0 @@
-import{aa as e,oa as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as iblVoxelGridVertexShader};

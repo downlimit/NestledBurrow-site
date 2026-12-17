@@ -1,1 +1,0 @@
-import{$t as e,en as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as highlightsPixelShaderWGSL};

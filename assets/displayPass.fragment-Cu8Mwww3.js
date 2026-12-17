@@ -1,1 +1,0 @@
-import{Lo as e,Ro as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as displayPassPixelShader};

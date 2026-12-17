@@ -1,0 +1,1 @@
+import{En as e,Tn as t}from"./babylon.inspector.bundle-BDe-0y8z.js";e();export{t as geometryVertexShaderWGSL};

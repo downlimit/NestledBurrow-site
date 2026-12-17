@@ -1,1 +1,0 @@
-import{Sr as e,xr as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as boundingBoxRendererPixelShaderWGSL};

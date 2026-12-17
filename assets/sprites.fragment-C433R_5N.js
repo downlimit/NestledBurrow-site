@@ -1,1 +1,0 @@
-import{g as e,h as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as spritesPixelShaderWGSL};

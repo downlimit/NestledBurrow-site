@@ -1,1 +1,0 @@
-import{Sa as e,xa as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as iblIcdfPixelShader};

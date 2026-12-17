@@ -1,1 +1,0 @@
-import{ga as e,ha as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as iblShadowDebugPixelShader};

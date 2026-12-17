@@ -1,0 +1,1 @@
+import{Ni as e,Pi as t}from"./babylon.inspector.bundle-BDe-0y8z.js";e();export{t as meshUVSpaceRendererVertexShader};

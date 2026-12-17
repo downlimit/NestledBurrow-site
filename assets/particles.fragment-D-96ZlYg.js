@@ -1,1 +1,0 @@
-import{_i as e,vi as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as particlesPixelShader};

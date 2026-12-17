@@ -1,1 +1,0 @@
-import{ao as e,oo as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as geometryVertexShader};

@@ -1,0 +1,1 @@
+import{$a as e,eo as t}from"./babylon.inspector.bundle-BDe-0y8z.js";t();export{e as glowMapGenerationVertexShader};

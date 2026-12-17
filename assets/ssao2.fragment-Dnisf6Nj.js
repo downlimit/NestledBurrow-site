@@ -1,1 +1,0 @@
-import{Gr as e,Kr as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as ssao2PixelShader};

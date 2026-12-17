@@ -1,1 +1,0 @@
-import{Fn as e,In as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as fxaaPixelShaderWGSL};

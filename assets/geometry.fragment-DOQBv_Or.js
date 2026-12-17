@@ -1,1 +1,0 @@
-import{Dn as e,On as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as geometryPixelShaderWGSL};

@@ -1,1 +1,0 @@
-import{Ga as e,Ka as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as greasedLinePixelShader};

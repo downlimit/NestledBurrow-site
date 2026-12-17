@@ -1,1 +1,0 @@
-import{di as e,fi as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as pickingVertexShader};

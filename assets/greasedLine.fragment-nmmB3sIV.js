@@ -1,1 +1,0 @@
-import{dn as e,fn as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as greasedLinePixelShaderWGSL};

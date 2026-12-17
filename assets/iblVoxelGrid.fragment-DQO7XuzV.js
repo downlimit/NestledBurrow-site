@@ -1,1 +1,0 @@
-import{ca as e,sa as t}from"./babylon.inspector.bundle-PLBEAntz.js";e();export{t as iblVoxelGridPixelShader};

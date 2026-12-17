@@ -1,1 +1,0 @@
-import{_r as e,vr as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as chromaticAberrationPixelShaderWGSL};

@@ -1,1 +1,0 @@
-import{J as e,q as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as meshUVSpaceRendererMaskerPixelShaderWGSL};

@@ -1,1 +1,0 @@
-import{Hi as e,Vi as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as lensFlareVertexShader};

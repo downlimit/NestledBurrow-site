@@ -1,1 +1,0 @@
-import{ds as e,fs as t}from"./babylon.inspector.bundle-PLBEAntz.js";t();export{e as backgroundVertexShader};
